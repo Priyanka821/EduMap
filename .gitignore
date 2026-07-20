@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# User environment variables & credentials (must never be committed)
+.env
+backend/.env
+frontend/.env
+*.local
+
+# Streamlit runtime / secrets (exclude config.toml so theme settings are pushed)
+.streamlit/runtime/
+.streamlit/secrets.toml
+.streamlit/secret/
+
+# System / OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
